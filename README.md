@@ -1,0 +1,1 @@
+Useful to keep a track on your placement process specially for freshers who are preparing for internships and jobs. You can organize and keep a track on your companies you have applied, no. of companies you have selected for , Roles you're aiming for and status updates.
